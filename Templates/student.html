@@ -1,0 +1,27 @@
+
+<div class="container">
+{% extends 'base.html' %}
+{% block body %}
+    
+<h1>Student Table</h1>
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Phone</th>
+    <th>Subject</th>
+  </tr>
+  {% for i in students %}
+    <tr>
+        <td>{{i.Name}}</td>
+        <td>{{i.Email}}</td>
+        <td>{{i.Phone}}</td>
+        <td>{{i.Subject}}</td>
+    </tr>
+  {% endfor %}
+  
+</table>
+
+{% endblock %}
+</div>
